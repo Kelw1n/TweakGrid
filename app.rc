@@ -1,0 +1,40 @@
+1 24 "app.manifest"
+72 ICON "Assets/app.ico"
+101 RCDATA "Assets/BYND-TOOL.exe"
+102 RCDATA "Assets/pci.ids"
+103 RCDATA "Assets/LLC-CERTIFIED.pow"
+104 RCDATA "Assets/CPMono_v07_Plain.otf"
+105 RCDATA "Assets/LLG_Relicus.ttf"
+106 RCDATA "Assets/CPMono.txt"
+107 RCDATA "Assets/Seniroad.txt"
+108 RCDATA "Assets/CRU.exe"
+109 RCDATA "Assets/reset-all.exe"
+110 RCDATA "Assets/restart.exe"
+111 RCDATA "Assets/restart64.exe"
+112 RCDATA "Assets/CRU-Info.txt"
+#include "pack-payloads.rc"
+
+1 VERSIONINFO
+FILEVERSION 0,12,2,0
+PRODUCTVERSION 0,12,2,0
+FILEOS 0x40004
+FILETYPE 0x1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "FileDescription", "Tweak Grid by @keIw1n\0"
+      VALUE "FileVersion", "0.12.2\0"
+      VALUE "InternalName", "TweakGrid\0"
+      VALUE "OriginalFilename", "TweakGrid.exe\0"
+      VALUE "ProductName", "Tweak Grid\0"
+      VALUE "ProductVersion", "0.12.2\0"
+      VALUE "Comments", "Telegram: https://t.me/keIw1n\0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0409, 1200
+  END
+END

@@ -1,0 +1,6 @@
+/TweakGrid.exe
+*.res
+*.tmp.*
+/Assets/
+/outputs/
+/work/

@@ -11,6 +11,8 @@
 
 <p align="center"><a href="https://github.com/Kelw1n/TweakGrid/releases/latest"><b>Скачать выпуск</b></a> · <a href="#возможности">Возможности</a> · <a href="#сборка">Сборка</a> · <a href="CHANGELOG.md">История изменений</a> · <a href="https://github.com/Kelw1n/TweakGrid/issues">Сообщить об ошибке</a></p>
 
+<p align="center"><img src="docs/screenshot.png" alt="Интерфейс TweakGrid 0.12.2" width="100%"></p>
+
 ## Возможности
 
 | Раздел | Что доступно |

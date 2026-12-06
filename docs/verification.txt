@@ -1,0 +1,12 @@
+TweakGrid 0.12.2
+--self-test : 0
+--self-test-ui : 0
+--verify-bundle : 0
+--verify-extraction : 0
+--verify-apps : 0
+--verify-nvidia-v4 : 0
+--verify-winget : 0
+
+Regression tests: retired 0x02 catalog entry absent; original 0x18 retained; malformed and oversized profiles rejected.
+BYND binary and launcher: byte-identical to 0.12.1.
+No optimization, removal or restore executed on the live PC.
